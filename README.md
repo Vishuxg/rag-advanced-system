@@ -82,7 +82,7 @@ rag-advanced-system/
 ### 1. Clone Repository
 
 ```bash
-git clone <your-repo-link>
+git clone 
 cd rag-advanced-system
 ```
 
