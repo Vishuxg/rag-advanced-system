@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sentence-transformers
+faiss-cpu
+rank-bm25
+transformers
+torch
+accelerate
+peft
+datasets
+numpy
+pydantic
+python-dotenv
+pypdf
+tqdm
+scikit-learn

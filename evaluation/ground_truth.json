@@ -1,0 +1,12 @@
+[
+  {
+    "query": "What is Sharpe ratio?",
+    "answer": "Sharpe ratio measures risk-adjusted return.",
+    "relevant_docs": ["sample_1", "sample_2"]
+  },
+  {
+    "query": "Explain volatility in simple terms.",
+    "answer": "Volatility describes how much and how quickly a value changes.",
+    "relevant_docs": ["sample_3"]
+  }
+]
